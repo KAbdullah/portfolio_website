@@ -1,3 +1,4 @@
-.loser {
-	color: blue;
+html {
+	background-image: url("linux_background.jpg");
+	background-size: cover;
 }
